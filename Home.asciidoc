@@ -4,7 +4,7 @@ Welcome to the vroomvault_project wiki!
 
 ## Tables
 
-Brands
+### Brands
 
 ㄴ id
 
@@ -12,14 +12,14 @@ Brands
 
 ㄴ country_id
 
-Countries
+### Countries
 
 ㄴ id
 
 ㄴ country
 
 
-Customers
+### Customers
 
 ㄴ id
 
@@ -29,7 +29,7 @@ Customers
 
 ㄴ address
 
-Inventory
+### Inventory
 
 ㄴ id
 
@@ -44,7 +44,7 @@ Inventory
 ㄴ brand id
 
 
-Rentals
+### Rentals
 
 ㄴ id
 
